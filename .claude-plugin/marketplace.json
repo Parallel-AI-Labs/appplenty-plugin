@@ -1,0 +1,15 @@
+{
+  "name": "appplenty-plugin",
+  "owner": {
+    "name": "AppPlenty",
+    "url": "https://appplenty.com"
+  },
+  "plugins": [
+    {
+      "name": "appplenty",
+      "source": "./",
+      "description": "Build and publish full-stack web apps by chat: pages, data tables, sign-in and a private backend, with screenshots and error checks as it builds."
+    }
+  ],
+  "description": "AppPlenty's plugin for building web apps by chat."
+}

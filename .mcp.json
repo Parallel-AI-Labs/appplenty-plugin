@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "appplenty": {
+      "type": "http",
+      "url": "https://app.appplenty.com/api/v0/mcp"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "appplenty",
+  "version": "1.0.0",
+  "description": "Build and publish full-stack web apps by chat: pages, data tables, sign-in and a private backend, with screenshots and error checks as it builds.",
+  "author": {
+    "name": "AppPlenty",
+    "url": "https://appplenty.com"
+  },
+  "homepage": "https://appplenty.com",
+  "repository": "https://github.com/Parallel-AI-Labs/appplenty-plugin",
+  "license": "MIT",
+  "keywords": [
+    "app-builder",
+    "full-stack",
+    "web-apps",
+    "no-code",
+    "backend",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://appplenty.com/privacy"
+}

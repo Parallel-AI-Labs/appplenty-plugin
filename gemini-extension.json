@@ -1,0 +1,11 @@
+{
+  "name": "appplenty",
+  "version": "1.0.0",
+  "description": "Build and publish full-stack web apps by chat: pages, data tables, sign-in and a private backend, with screenshots and error checks as it builds.",
+  "mcpServers": {
+    "appplenty": {
+      "httpUrl": "https://app.appplenty.com/api/v0/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
